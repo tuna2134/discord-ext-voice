@@ -462,7 +462,7 @@ dependencies = [
  "scrypt",
  "sha2",
  "subtle",
- "thiserror 2.0.21",
+ "thiserror 2.0.32",
  "tracing",
 ]
 
@@ -521,7 +521,7 @@ dependencies = [
  "serde_json",
  "serenity-voice-model",
  "symphonia",
- "thiserror 2.0.21",
+ "thiserror 2.0.32",
  "tokio",
  "tokio-rustls",
  "tokio-tungstenite",
@@ -1614,7 +1614,7 @@ dependencies = [
  "rayon",
  "serde",
  "serde_bytes",
- "thiserror 2.0.21",
+ "thiserror 2.0.32",
  "tls_codec",
  "zeroize",
 ]
@@ -1643,7 +1643,7 @@ dependencies = [
  "openmls_traits",
  "serde",
  "serde_json",
- "thiserror 2.0.21",
+ "thiserror 2.0.32",
 ]
 
 [[package]]
@@ -1667,7 +1667,7 @@ dependencies = [
  "rand_chacha 0.3.1",
  "serde",
  "sha2",
- "thiserror 2.0.21",
+ "thiserror 2.0.32",
  "tls_codec",
 ]
 
@@ -2828,11 +2828,11 @@ dependencies = [
 
 [[package]]
 name = "thiserror"
-version = "2.0.21"
+version = "2.0.32"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "09e52cb86a36cede5cb101bf8908837b3e4c6e5e59fe7fd85c23fb56200d189e"
+checksum = "9e8694ddce8283bcba300341399ee0ec1700ca7765170f9b03f85e5ec829a35c"
 dependencies = [
- "thiserror-impl 2.0.21",
+ "thiserror-impl 2.0.32",
 ]
 
 [[package]]
@@ -2848,13 +2848,14 @@ dependencies = [
 
 [[package]]
 name = "thiserror-impl"
-version = "2.0.21"
+version = "2.0.32"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "fe5197923287db20a58125f0bc85c062f7f2c892de97b18c356f9efb14b28524"
+checksum = "dfb610aeb9fc84e5366be6490386efb0ea1525a3a194ddb143c6b2bfe6478a79"
 dependencies = [
  "proc-macro2",
  "quote",
  "syn 3.0.9",
+ "unicode-ident",
 ]
 
 [[package]]
@@ -3042,7 +3043,7 @@ dependencies = [
  "log",
  "rand 0.10.4",
  "sha1",
- "thiserror 2.0.21",
+ "thiserror 2.0.32",
 ]
 
 [[package]]
